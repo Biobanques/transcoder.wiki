@@ -20,6 +20,19 @@
   *init the db under mysql  
     `>source /var/www/transcoder/protected/data/dump_transcoder_v0.1.sql`  
 
+* Set the  properties to access to the db
+  * Edit /var/www/transcoder/protected/config/main.php
+  * Set the lines related to the db access
+    `'db' => array(`  
+            `'connectionString' => 'mysql:host=localhost;dbname=transcoder',`  
+            `'emulatePrepare' => true,`  
+            `'username' => 'tcUser',`  
+            `'password' => 'tc@mypass',`  
+            `'charset' => 'utf8',`  
+        `),`
+
+
+
 ***
 
 * Option 1 - create a virtualhost under Apache  
@@ -49,4 +62,11 @@
 	`AddDefaultCharset utf-8   `  
 `</Directory> ` 
  
+
+* Restart your Apache server
+
+* Check if it 's works locally
+http://localhost/transcoder  
+or  
+http://transcoder.local
 
