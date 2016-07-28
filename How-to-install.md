@@ -9,8 +9,8 @@
 * Get the source code
 * Copy the folder ./transcoder into your targeted folder, for example /var/www/transcoder
 * Set the appropriate rights to the cache folders 
->`sudo chmod ugo+rwx /var/www/transcoder/protected/runtime/`
-**` sudo chmod ugo+rwx /var/www/transcoder/assets/`
+-`sudo chmod ugo+rwx /var/www/transcoder/protected/runtime/`
+-` sudo chmod ugo+rwx /var/www/transcoder/assets/`
 * Install the database under mysql server
 ** create the database
 
