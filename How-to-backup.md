@@ -6,7 +6,7 @@ You need to set a crontask to run this script
 `#!/bin/sh`  
 
 `#  transcoder_backup_script.sh`  
-`#  script to backup bdd under mongo and archive site`  
+`#  script to backup bdd under mysql and archive site`  
 `# backup bdd, backup site`  
 `# send them to the FTP of backups`  
 `#  Created by nmalservet on 19/06/2015.`  
