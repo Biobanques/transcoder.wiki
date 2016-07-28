@@ -22,7 +22,7 @@
 
 ***
 
-* Option 1 - create a virtualhost under Apache
+* Option 1 - create a virtualhost under Apache  
 `<VirtualHost *:80>  `
 `ServerAdmin mymail@gmail.com  `
 `DocumentRoot "/var/www/transcoder/"  `
@@ -38,7 +38,7 @@
 
 ***
 
-* Option 2 - create a suffix to an url 
+* Option 2 - create a suffix to an url  
 `Alias /transcoder "/var/www/transcoder/"  `
 `<Directory "/var/www/transcoder/">  `
 	`Options FollowSymLinks Indexes  `
