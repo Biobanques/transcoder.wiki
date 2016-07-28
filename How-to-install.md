@@ -12,9 +12,9 @@
 `>sudo chmod ugo+rwx /var/www/transcoder/protected/runtime/`    
 `>sudo chmod ugo+rwx /var/www/transcoder/assets/`  
 * Install the database under mysql server
-.. * create the database  
+  * create the database  
 `>create database transcoder`
-..*create a user with admin rights on this database  
+  *create a user with admin rights on this database  
 `>CREATE USER 'tcUser'@'localhost' IDENTIFIED BY 'tc@mypass';`  
 `>GRANT ALL PRIVILEGES ON *.* TO 'tcUser'@'localhost' WITH GRANT OPTION;`  
 ..*init the db under mysql  
