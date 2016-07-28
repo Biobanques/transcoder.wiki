@@ -23,30 +23,30 @@
 ***
 
 * Option 1 - create a virtualhost under Apache  
-`<VirtualHost *:80>  `
-`ServerAdmin mymail@gmail.com  `
-`DocumentRoot "/var/www/transcoder/"  `
-`ServerName transcoder.local  `
-`ErrorLog "/private/var/log/apache2/transcoder.error_log"  `
-`CustomLog "/private/var/log/apache2/transcoder.access_log" common  `
-        `<Directory "/var/www/transcoder/">  `
-            `Options Indexes FollowSymLinks   `
-            `AllowOverride All  `
-        `Require all granted  `
-        `</Directory>  `
-`</VirtualHost> ` 
+`<VirtualHost *:80>`  
+`ServerAdmin mymail@gmail.com`  
+`DocumentRoot "/var/www/transcoder/"`  
+`ServerName transcoder.local  `  
+`ErrorLog "/private/var/log/apache2/transcoder.error_log"  `  
+`CustomLog "/private/var/log/apache2/transcoder.access_log" common  `  
+        `<Directory "/var/www/transcoder/">  `  
+            `Options Indexes FollowSymLinks   `  
+            `AllowOverride All  `  
+        `Require all granted  `  
+        `</Directory>  `  
+`</VirtualHost> `   
 
 ***
 
 * Option 2 - create a suffix to an url  
-`Alias /transcoder "/var/www/transcoder/"  `
-`<Directory "/var/www/transcoder/">  `
-	`Options FollowSymLinks Indexes  `
-	`AllowOverride all  `
-	`Order allow,deny  `
-	`allow from all  `
-	`#deny from all  `
-	`AddDefaultCharset utf-8   `
+`Alias /transcoder "/var/www/transcoder/"  `  
+`<Directory "/var/www/transcoder/">  `  
+	`Options FollowSymLinks Indexes  `  
+	`AllowOverride all  `   
+	`Order allow,deny  `  
+	`allow from all  `  
+	`#deny from all  `  
+	`AddDefaultCharset utf-8   `  
 `</Directory> ` 
  
 
