@@ -52,3 +52,10 @@ You need to set a crontask to run this script
 `rm $FILENAME_ALL`  
 
 `echo "end of the backup process"`
+
+* Run the script by a crontask. To do it, edit the crontab  
+crontab -e
+    * Add a crontask by adding a line like that  
+      0 19 * * * /data/scripts/transcoder_backup_script.sh  
+  
+       NB : if you don't want to receive system notifications with this crontask, add at the end of the line `> /dev/null`
