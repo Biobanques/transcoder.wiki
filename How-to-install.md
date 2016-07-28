@@ -15,8 +15,8 @@
   * create the database  
 `>create database transcoder`
   *create a user with admin rights on this database  
-`>CREATE USER 'tcUser'@'localhost' IDENTIFIED BY 'tc@mypass';`  
-`>GRANT ALL PRIVILEGES ON *.* TO 'tcUser'@'localhost' WITH GRANT OPTION;`  
+``>CREATE USER 'tcUser'@'localhost' IDENTIFIED BY 'tc@mypass';`  `
+``>GRANT ALL PRIVILEGES ON *.* TO 'tcUser'@'localhost' WITH GRANT OPTION;` ` 
   *init the db under mysql  
 `>source /var/www/transcoder/protected/data/dump_transcoder_v0.1.sql`  
 
