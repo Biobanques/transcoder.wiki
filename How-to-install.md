@@ -65,7 +65,7 @@
 
 * Restart your Apache server
 
-* Check if it 's works locally
+* Check if it 's works locally  
 http://localhost/transcoder  
 or  
 http://transcoder.local
