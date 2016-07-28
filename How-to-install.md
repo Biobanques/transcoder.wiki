@@ -22,7 +22,7 @@
 
 * Set the  properties to access to the db
   * Edit /var/www/transcoder/protected/config/main.php
-  * Set the lines related to the db access
+  * Set the lines related to the db access  
     `'db' => array(`  
             `'connectionString' => 'mysql:host=localhost;dbname=transcoder',`  
             `'emulatePrepare' => true,`  
